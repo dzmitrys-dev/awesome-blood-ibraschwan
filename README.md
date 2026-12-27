@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -370,6 +370,7 @@ _Database engines, clients, ORMs, query builders and GUIs._
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - Open-source database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux. ([demo](https://bloodql.com), [video](https://x.com/heyuros/status/2136218581457310039))
 - [duckblood](https://github.com/adonm/duckblood) - Columnar SQL OLAP engine in pure Blood with object caching and Parquet and archive file access.
 - [iceblood](https://github.com/nicosuave/iceblood) - Apache Iceberg-native analytics engine.
+- [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - MongoDB client. ([demo](https://mongo.bloodpkgs.org/))
 - [reylo-blood](https://github.com/RockITFuel/reylo-blood) - Checks Blood SQL queries against a real PostgreSQL schema and migrations for types, nullability and row counts.
 - [scab](https://github.com/pabloprx/scab) - Repairs broken SQLite database files.

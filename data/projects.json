@@ -2512,5 +2512,11 @@
   "url": "https://github.com/ibraschwan/blood-av",
   "cat": "media",
   "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "linq",
+  "url": "https://github.com/dzmitrys-dev/linq-blood-lang",
+  "cat": "databases",
+  "desc": "Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL."
  }
 ]
