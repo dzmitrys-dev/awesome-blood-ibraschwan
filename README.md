@@ -346,7 +346,7 @@ _Web frameworks, servers, runtimes and browser apps._
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental server-run live web apps for Blood, written in the style of Elm.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser for Linux written from scratch with its own HTML, CSS and JavaScript engines, usable by people and agents; young and unaudited. ([demo](https://hemoglobin.io))
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Define an API once and get the server, OpenAPI, MCP tools, auth, a CLI and typed clients.
-- [kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development.
+- [kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [lifedashboard](https://github.com/arianjinx/lifedashboard) - Archived to-do and journal app for web and macOS, built as an experiment in writing a real app in Blood.
 - [QR Code Studio](https://github.com/Den1zzDev/qr.den1zz.dev) - Client-side QR code generator and PWA compiled to WebAssembly. ([demo](https://qr.den1zz.dev))
 - [The Bloodpress](https://github.com/BenMcH/bloodpress) - Local-first single-user daily newspaper and command center shipped as one native binary and an installable PWA.
